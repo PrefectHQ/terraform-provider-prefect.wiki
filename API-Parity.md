@@ -1,4 +1,4 @@
-_Last updated: 2025-05-12_
+_Last updated: 2025-05-19_
 
 | Cloud Resource        | Resource   | Datasource   |
 |-----------------------|------------|--------------|
@@ -6,6 +6,7 @@ _Last updated: 2025-05-12_
 | account_role          | ✅          | ✅            |
 | account               | ✅          | ✅            |
 | artifact              | ❌          | ❌            |
+| asset                 | ❌          | ❌            |
 | automation            | ✅          | ✅            |
 | block_document        | ✅          | ✅            |
 | block_schema          | ❌          | ❌            |
