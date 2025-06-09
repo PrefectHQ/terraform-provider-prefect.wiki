@@ -1,4 +1,4 @@
-_Last updated: 2025-06-02_
+_Last updated: 2025-06-09_
 
 | Cloud Resource        | Resource   | Datasource   |
 |-----------------------|------------|--------------|
@@ -9,7 +9,7 @@ _Last updated: 2025-06-02_
 | asset                 | ❌          | ❌            |
 | automation            | ✅          | ✅            |
 | block_document        | ✅          | ✅            |
-| block_schema          | ❌          | ❌            |
+| block_schema          | ✅          | ❌            |
 | block_type            | ✅          | ✅            |
 | bot                   | ✅          | ✅            |
 | concurrency_limits_v2 | ✅          | ✅            |
