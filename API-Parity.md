@@ -1,4 +1,4 @@
-_Last updated: 2025-08-25_
+_Last updated: 2025-09-01_
 
 | Cloud Resource        | Resource   | Datasource   |
 |-----------------------|------------|--------------|
@@ -19,6 +19,7 @@ _Last updated: 2025-08-25_
 | notification          | ✅          | ❌            |
 | resource              | ❌          | ❌            |
 | sla                   | ✅          | ❌            |
+| span                  | ❌          | ❌            |
 | team                  | ✅          | ✅            |
 | user                  | ✅          | ❌            |
 | variable              | ✅          | ✅            |
