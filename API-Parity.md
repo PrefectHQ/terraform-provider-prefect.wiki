@@ -1,4 +1,4 @@
-_Last updated: 2025-12-15_
+_Last updated: 2025-12-22_
 
 | Cloud Resource        | Resource   | Datasource   |
 |-----------------------|------------|--------------|
