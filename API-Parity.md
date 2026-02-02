@@ -1,4 +1,4 @@
-_Last updated: 2026-01-26_
+_Last updated: 2026-02-02_
 
 | Cloud Resource        | Resource   | Datasource   |
 |-----------------------|------------|--------------|
@@ -15,8 +15,6 @@ _Last updated: 2026-01-26_
 | concurrency_limits_v2 | ✅          | ✅            |
 | deployment            | ✅          | ✅            |
 | flow                  | ✅          | ❌            |
-| lense                 | ❌          | ❌            |
-| notification          | ✅          | ❌            |
 | resource              | ❌          | ❌            |
 | sla                   | ✅          | ❌            |
 | span                  | ❌          | ❌            |
