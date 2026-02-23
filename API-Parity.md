@@ -1,4 +1,4 @@
-_Last updated: 2026-02-16_
+_Last updated: 2026-02-23_
 
 | Cloud Resource                  | Resource   | Datasource   |
 |---------------------------------|------------|--------------|
@@ -6,14 +6,19 @@ _Last updated: 2026-02-16_
 | account_role                    | ✅          | ✅            |
 | account                         | ✅          | ✅            |
 | artifact                        | ❌          | ❌            |
+| asset_publication               | ❌          | ❌            |
+| asset_subscription              | ❌          | ❌            |
 | asset                           | ❌          | ❌            |
 | automation                      | ✅          | ✅            |
+| available_asset                 | ❌          | ❌            |
 | block_document                  | ✅          | ✅            |
 | block_schema                    | ✅          | ❌            |
 | block_type                      | ✅          | ✅            |
 | bot                             | ✅          | ✅            |
 | concurrency_limits_v2           | ✅          | ✅            |
 | deployment                      | ✅          | ✅            |
+| event_publication               | ❌          | ❌            |
+| event_subscription              | ❌          | ❌            |
 | flow                            | ✅          | ❌            |
 | resource                        | ❌          | ❌            |
 | sla                             | ✅          | ❌            |
