@@ -1,4 +1,4 @@
-_Last updated: 2026-03-02_
+_Last updated: 2026-03-09_
 
 | Cloud Resource                  | Resource   | Datasource   |
 |---------------------------------|------------|--------------|
@@ -20,6 +20,7 @@ _Last updated: 2026-03-02_
 | event_publication               | ❌          | ❌            |
 | event_subscription              | ❌          | ❌            |
 | flow                            | ✅          | ❌            |
+| managed_automation              | ❌          | ❌            |
 | resource                        | ❌          | ❌            |
 | sla                             | ✅          | ❌            |
 | span                            | ❌          | ❌            |
