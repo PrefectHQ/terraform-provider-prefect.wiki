@@ -1,7 +1,8 @@
-_Last updated: 2026-03-30_
+_Last updated: 2026-04-06_
 
 | Cloud Resource                  | Resource   | Datasource   |
 |---------------------------------|------------|--------------|
+| account_image                   | ❌          | ❌            |
 | account_membership              | ✅          | ✅            |
 | account_role                    | ✅          | ✅            |
 | account                         | ✅          | ✅            |
