@@ -1,4 +1,4 @@
-_Last updated: 2026-06-22_
+_Last updated: 2026-06-29_
 
 | Cloud Resource                  | Resource   | Datasource   |
 |---------------------------------|------------|--------------|
@@ -20,6 +20,7 @@ _Last updated: 2026-06-22_
 | deployment                      | ✅          | ✅            |
 | event_publication               | ❌          | ❌            |
 | event_subscription              | ❌          | ❌            |
+| execution_plan                  | ❌          | ❌            |
 | flow                            | ✅          | ❌            |
 | managed_automation              | ❌          | ❌            |
 | managed_execution               | ❌          | ❌            |
