@@ -1,4 +1,4 @@
-_Last updated: 2026-07-06_
+_Last updated: 2026-07-13_
 
 | Cloud Resource                  | Resource   | Datasource   |
 |---------------------------------|------------|--------------|
@@ -23,8 +23,8 @@ _Last updated: 2026-07-06_
 | execution_plan                  | ❌          | ❌            |
 | flow                            | ✅          | ❌            |
 | managed_automation              | ❌          | ❌            |
-| managed_execution               | ❌          | ❌            |
 | pin                             | ❌          | ❌            |
+| prefect_serverless              | ❌          | ❌            |
 | resource                        | ❌          | ❌            |
 | sla                             | ✅          | ❌            |
 | span                            | ❌          | ❌            |
