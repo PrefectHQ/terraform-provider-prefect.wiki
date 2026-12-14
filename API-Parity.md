@@ -1,4 +1,4 @@
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-14_
 
 | Cloud Resource                  | Resource   | Datasource   |
 |---------------------------------|------------|--------------|
@@ -6,6 +6,8 @@ _Last updated: 2026-12-07_
 | account_membership              | ✅          | ✅            |
 | account_role                    | ✅          | ✅            |
 | account                         | ✅          | ✅            |
+| agent_fleet_analytic            | ❌          | ❌            |
+| agent_session                   | ❌          | ❌            |
 | artifact                        | ❌          | ❌            |
 | asset_publication               | ❌          | ❌            |
 | asset_subscription              | ❌          | ❌            |
